@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Beats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Music Beats</h1>
+
+        <!-- Buttons for different categories -->
+        <div class="buttons">
+            <button id="all" onclick="filterCategory('all')">All</button>
+            <button id="melodies" onclick="filterCategory('melodies')">Melodies</button>
+            <button id="drums" onclick="filterCategory('drums')">Drums</button>
+            <button id="808" onclick="filterCategory('808')">808</button>
+            <button id="effects" onclick="filterCategory('effects')">Effects</button>
+            <button id="one-shots" onclick="filterCategory('one-shots')">One Shots</button>
+            <button id="guitars" onclick="filterCategory('guitars')">Guitars</button>
+        </div>
+
+        <!-- Container for displaying products -->
+        <div id="product-list" class="product-list">
+            <!-- Example sound list will be inserted here -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

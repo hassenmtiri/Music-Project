@@ -1,0 +1,92 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #222;
+}
+
+h1 a {
+    text-decoration: none;
+    color: white;
+}
+h1{
+
+    font-size: 2.9rem;
+    text-align: center;
+    
+}
+h2{
+ 
+    color: white;
+}
+
+
+
+.sig {
+   
+    margin-top: 10vh;
+    width: 40%;
+    margin-left: 32%;
+}
+.sig input{
+    width: 35vw;
+    margin-bottom: 40px;
+    background-color: #222;
+    height: 35px;
+    font-size: 1.2rem;
+    border-width: 0px 0px 3px 0px;
+    border-color: white;
+    outline: 0px;
+    color: white;
+}
+.b2 {
+    background-color: #7b7b7b;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 8px;
+    border-width: 0px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.b2:hover{
+    background-color: #7b7b7b64;
+}
+.b1 {
+    background-color: #7b7b7b56;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 8px;
+    border-width: 0px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.b1:hover{
+    background-color: #7b7b7b21;
+}
+.bu {
+    width: 35vw;
+    display: flex;
+    justify-content: space-between;
+}
+.other {
+    margin-top: 10vh;
+    width: 30%;
+    margin-left: 33%;
+    text-align: center;
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 20%;
+}
+.other a {
+    color: rgb(0, 108, 250);
+    text-decoration: none;
+    
+}
+.other .activate {
+
+    padding-bottom: 15px; 
+}
+button a {
+    text-decoration: none;
+    color: white;
+}

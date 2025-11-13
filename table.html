@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer</title>
+    <link rel="stylesheet" href="visualizer.css">
+</head>
+<body>
+    <div id="content">
+        <!-- Static text message (h1) -->
+        <h1 id="text-message" style="text-align: center;">Enjoy the Music and Dance!</h1>
+        
+        <!-- Container for all GIFs (left, center, right) -->
+        <div id="gif-container" style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+            <!-- Left GIF -->
+            <img src="https://media.giphy.com/media/Pj0ImHcPTGs9YclBm3/giphy.gif?cid=790b7611rfsning0vh1chtepz7j9ocbh6e22dv2kzzwfj168&ep=v1_gifs_search&rid=giphy.gif&ct=g" 
+                 alt="Left Dancing GIF" style="max-width: 200px; border-radius: 8px;">
+            
+            <!-- Center GIF (already existing) -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmZzbmluZzB2aDFjaHRlcHo3ajlvY2JoNmUyMmR2Mmt6endmajE2OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2Sq9yLMNpum7LkXK/giphy.gif" 
+                 alt="Center Dancing GIF" style="max-width: 400px; border-radius: 8px;">
+            
+            <!-- Right GIF -->
+            <img src="https://media.giphy.com/media/Pj0ImHcPTGs9YclBm3/giphy.gif?cid=790b7611rfsning0vh1chtepz7j9ocbh6e22dv2kzzwfj168&ep=v1_gifs_search&rid=giphy.gif&ct=g" 
+                 alt="Right Dancing GIF" style="max-width: 200px; border-radius: 8px;">
+        </div>
+        
+        <!-- Canvas for visualizer -->
+        <canvas id="canvas"></canvas>
+
+        <!-- Hidden audio control -->
+        <audio id="audio" controls style="display:none;"></audio>
+    </div>
+
+    <script src="table.js"></script>
+</body>
+</html>
